@@ -3,7 +3,7 @@ import Link from "next/link";
 import Icon from "./Icon";
 import EnquiryButton from "./EnquiryButton";
 import { Container } from "./ui";
-import { disclaimer, mapsHref, navLinks, site, telHref, whatsappHref } from "@/lib/site";
+import { disclaimer, mailHref, mapsHref, navLinks, site, telHref, whatsappHref } from "@/lib/site";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -52,6 +52,10 @@ export default function Footer() {
               <a href={telHref} className="flex items-center gap-3 transition hover:text-blush-300">
                 <Icon name="phone" className="shrink-0 text-lg text-blush-300" />
                 {site.phoneDisplay}
+              </a>
+              <a href={mailHref} className="flex items-center gap-3 break-all transition hover:text-blush-300">
+                <Icon name="mail" className="shrink-0 text-lg text-blush-300" />
+                {site.email}
               </a>
               <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-blush-300">
                 <Icon name="whatsapp" className="shrink-0 text-lg text-blush-300" />

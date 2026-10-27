@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
-import { site, telHref } from "@/lib/site";
+import { mailHref, site, telHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -194,6 +194,8 @@ const sections: LegalSection[] = [
           {site.addressLine}
           <br />
           Phone: <a href={telHref}>{site.phoneDisplay}</a>
+          <br />
+          Email: <a href={mailHref}>{site.email}</a>
         </address>
         <p>
           We will acknowledge your request and respond within the time required by law. If you are not satisfied with our response,

@@ -1,7 +1,7 @@
 import EnquiryForm from "../EnquiryForm";
 import Icon from "../Icon";
 import { Butterfly, Container, Wave } from "../ui";
-import { mapsHref, site, telHref, whatsappHref } from "@/lib/site";
+import { mailHref, mapsHref, site, telHref, whatsappHref } from "@/lib/site";
 
 export default function Contact() {
   const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&z=15&output=embed`;
@@ -36,6 +36,17 @@ export default function Contact() {
                   <span>
                     <span className="block text-[11px] uppercase tracking-[0.2em] text-white/55">Call us</span>
                     <span className="font-display text-2xl sm:text-3xl">{site.phoneDisplay}</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href={mailHref} className="group flex items-center gap-4">
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/25 text-xl transition group-hover:bg-white group-hover:text-plum-800">
+                    <Icon name="mail" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-[11px] uppercase tracking-[0.2em] text-white/55">Email us</span>
+                    <span className="break-all font-semibold">{site.email}</span>
                   </span>
                 </a>
               </li>

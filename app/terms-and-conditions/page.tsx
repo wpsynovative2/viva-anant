@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
-import { site, telHref } from "@/lib/site";
+import { mailHref, site, telHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
@@ -177,6 +177,8 @@ const sections: LegalSection[] = [
         {site.addressLine}
         <br />
         Phone: <a href={telHref}>{site.phoneDisplay}</a>
+        <br />
+        Email: <a href={mailHref}>{site.email}</a>
       </address>
     ),
   },

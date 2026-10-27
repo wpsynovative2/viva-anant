@@ -24,11 +24,13 @@ export default function JsonLd() {
         logo: `${url}/icons/icon-512.png`,
         image: `${url}/images/building-sunset-view.webp`,
         telephone: site.phoneE164,
+        email: site.email,
         address,
         areaServed: ["Virar", "Vasai-Virar", "Palghar", "Mumbai Metropolitan Region"],
         contactPoint: {
           "@type": "ContactPoint",
           telephone: site.phoneE164,
+          email: site.email,
           contactType: "sales",
           areaServed: "IN",
           availableLanguage: ["English", "Hindi", "Marathi"],
@@ -60,6 +62,7 @@ export default function JsonLd() {
         description: site.description,
         url,
         telephone: site.phoneE164,
+        email: site.email,
         address,
         hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`,
         image: [

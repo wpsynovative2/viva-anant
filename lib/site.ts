@@ -12,6 +12,7 @@ export const site = {
   phoneDisplay: "+91 70301 08596",
   phoneE164: "+917030108596",
   whatsapp: "917030106596",
+  email: "sales.anant@vivagroup.in",
   rera: "PM1240002600876",
   reraUrl: "https://maharera.maharashtra.gov.in/",
   address: {
@@ -45,6 +46,7 @@ export const site = {
 } as const;
 
 export const telHref = `tel:${site.phoneE164}`;
+export const mailHref = `mailto:${site.email}`;
 export const whatsappHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
   "Hi, I'm interested in Viva Anant, Virar West. Please share details."
 )}`;
