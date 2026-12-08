@@ -33,7 +33,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Railway connectivity, everyday conveniences and 1, 2 & 3 BHK options: why Virar West is a practical place to buy your first home.",
     category: "Homebuying Guide",
-    date: "2026-12-08",
+    date: "2026-12-05",
     image: "/images/family-living-room.webp",
     imageAlt: "A family relaxing together in the living room of their new home",
     keywords: [
