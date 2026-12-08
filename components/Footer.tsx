@@ -39,6 +39,11 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <Link href="/blogs" className="transition hover:text-blush-300">
+                  Blogs
+                </Link>
+              </li>
             </ul>
           </nav>
 

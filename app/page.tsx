@@ -8,6 +8,7 @@ import VirtualTour from "@/components/sections/VirtualTour";
 import FloorPlans from "@/components/sections/FloorPlans";
 import Connectivity from "@/components/sections/Connectivity";
 import Faq from "@/components/sections/Faq";
+import Blogs from "@/components/sections/Blogs";
 import Contact from "@/components/sections/Contact";
 import JsonLd from "@/components/JsonLd";
 import Preloader from "@/components/Preloader";
@@ -28,6 +29,7 @@ export default function Home() {
       <FloorPlans />
       <Connectivity />
       <Faq />
+      <Blogs />
       <Contact />
       <RevealObserver />
     </>

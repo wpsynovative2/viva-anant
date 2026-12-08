@@ -97,10 +97,15 @@ export default function JsonLd() {
     ],
   };
 
+  return <LdScript data={graph} />;
+}
+
+/** Renders any schema.org object as a JSON-LD script tag (with `<` escaped). */
+export function LdScript({ data }: { data: object }) {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
     />
   );
 }
